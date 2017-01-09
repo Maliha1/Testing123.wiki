@@ -14,9 +14,10 @@ Returns information about surfing conditions at a specific beach ID, including t
 3. because
 
 Another list:
-*Testing
+
+* Testing
 * testing again
-*testing one more time
+* testing one more time
 
 Code Sample
 ```javascript
