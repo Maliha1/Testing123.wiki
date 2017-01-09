@@ -9,6 +9,28 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 `surfreport/{beachId}`
 
+1. testing numbered
+2. list
+3. because
+
+Another list:
+*Testing
+* testing again
+*testing one more time
+
+Code Sample
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 ## HTTP method
 
 <span class="label label-primary">GET</span> 
